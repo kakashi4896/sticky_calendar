@@ -1,0 +1,15 @@
+{
+  "calendar_id": "primary",
+  "timezone": "Asia/Taipei",
+  "refresh_minutes": 15,
+  "always_on_top": true,
+  "width": 320,
+  "height": 400,
+  "pos_x": 1200,
+  "pos_y": 120,
+  "bg_color": "#FFF59D",
+  "header_color": "#FBC02D",
+  "text_color": "#212121",
+  "done_color": "#757575",
+  "font_family": "Noto Sans CJK TC"
+}

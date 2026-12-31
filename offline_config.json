@@ -1,0 +1,15 @@
+{
+  "timezone": "Asia/Taipei",
+  "always_on_top": false,
+  "width": 320,
+  "height": 420,
+  "pos_x": 1150,
+  "pos_y": 120,
+  "bg_color": "#FFF59D",
+  "header_color": "#FBC02D",
+  "history_bg_color": "#FFFDE7",
+  "history_header_color": "#F9A825",
+  "text_color": "#212121",
+  "done_color": "#757575",
+  "font_family": "Microsoft JhengHei UI"
+}
